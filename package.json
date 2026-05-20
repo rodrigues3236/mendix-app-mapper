@@ -1,0 +1,29 @@
+{
+  "name": "mendix-sdk-test",
+  "version": "1.0.0",
+  "description": "Extract and analyze Mendix application metadata (microflows, pages, entities) using the Platform SDK",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo Error: no test specified && exit 1"
+  },
+  "keywords": [
+    "mendix",
+    "sdk",
+    "api",
+    "automation",
+    "microflows",
+    "pages",
+    "entities",
+    "metadata",
+    "analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "mendixplatformsdk": "^5.2.0"
+  }
+}
